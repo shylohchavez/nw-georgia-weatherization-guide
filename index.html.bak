@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Expert weatherization services in Northwest Georgia. Learn about TVA weatherization programs, insulation types, energy audits, and air sealing. Anderson Heating, Air & Insulation - Calhoun, GA's trusted home efficiency experts since 1978.">
+    <meta name="keywords" content="weatherization NW Georgia, insulation contractor Calhoun GA, TVA weatherization program, energy audit Calhoun GA, air sealing NW Georgia, home insulation Gordon County">
+    <title>Weatherization Guide Northwest Georgia | Anderson Heating, Air & Insulation</title>
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:title" content="Weatherization Guide for Northwest Georgia Homes">
+    <meta property="og:description" content="Everything you need to know about TVA weatherization programs, insulation, air sealing, and energy efficiency in Calhoun, Dalton, Rome & NW Georgia.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://weatherization-nwga.com">
+    <meta property="og:image" content="https://johnandersonservice.com/images/weatherization-hero.jpg">
+    
+    <link rel="canonical" href="https://weatherization-nwga.com">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@700&amp;display=swap');
+        
+        :root {
+            --primary: #1e3a5f;
+            --accent: #c2410c;
+        }
+        
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        
+        h1, h2, h3 {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+            text-decoration: none;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+        
+        .nav-links a:hover {
+            color: #fed7aa;
+        }
+        
+        .hero {
+            background: linear-gradient(rgba(30, 58, 95, 0.85), rgba(30, 58, 95, 0.85)), url('https://picsum.photos/id/1016/2000/1200') center/cover no-repeat;
+            color: white;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 3.2rem;
+            color: white;
+            margin-bottom: 1rem;
+            line-height: 1.1;
+        }
+        
+        .hero p {
+            font-size: 1.25rem;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            opacity: 0.95;
+        }
+        
+        .cta-button {
+            background: #c2410c;
+            color: white;
+            padding: 1rem 2.5rem;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(194, 65, 12, 0.3);
+        }
+        
+        .cta-button:hover {
+            background: #9a3412;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(194, 65, 12, 0.4);
+        }
+        
+        .section {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .section-header h2 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 16px;
+            padding: 2rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            transition: transform 0.3s, box-shadow 0.3s;
+            border: 1px solid #f1e7d9;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 35px rgba(0,0,0,0.12);
+        }
+        
+        .card h3 {
+            color: var(--accent);
+            margin-top: 0;
+            font-size: 1.4rem;
+        }
+        
+        .highlight {
+            background: #fff7ed;
+            padding: 2.5rem;
+            border-radius: 16px;
+            border-left: 6px solid #c2410c;
+            margin: 2rem 0;
+        }
+        
+        .tva-box {
+            background: linear-gradient(135deg, #1e3a5f, #2c5282);
+            color: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            margin: 2rem 0;
+        }
+        
+        .faq {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 1rem;
+            border: 1px solid #e2d5c0;
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .faq-question {
+            width: 100%;
+            padding: 1.25rem 1.5rem;
+            background: #f8f1e3;
+            border: none;
+            text-align: left;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            background: white;
+            display: none;
+        }
+        
+        .footer {
+            background: #1e3a5f;
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        
+        .service-area {
+            font-size: 0.95rem;
+            color: #666;
+        }
+        
+        .stat {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 700;
+            color: var(--accent);
+            line-height: 1;
+        }
+        
+        .trust-bar {
+            background: #f8f1e3;
+            padding: 1rem;
+            text-align: center;
+            font-weight: 500;
+        }
+    </style>
+    
+    <!-- Schema Markup: LocalBusiness + FAQ + Article -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://weatherization-nwga.com/#business",
+          "name": "Anderson Heating, Air & Insulation",
+          "alternateName": "Anderson HAI",
+          "description": "Family-owned home services company specializing in HVAC, insulation, weatherization, air sealing, electrical, plumbing, and windows & doors in Northwest Georgia since 1978.",
+          "url": "https://johnandersonservice.com",
+          "telephone": "(706) 629-0749",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Calhoun, GA",
+            "addressLocality": "Calhoun",
+            "addressRegion": "GA",
+            "postalCode": "30701",
+            "addressCountry": "US"
+          },
+          "areaServed": [
+            "Calhoun GA", "Dalton GA", "Rome GA", "Chatsworth GA", "Fairmount GA", 
+            "Adairsville GA", "Resaca GA", "Jasper GA", "Ellijay GA", "Cartersville GA",
+            "Gordon County", "Northwest Georgia"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Weatherization Services",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "TVA Weatherization Program Assistance"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Home Energy Audits"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Attic & Wall Insulation Installation"
+                }
+              },
+              {
+                "@type": "Offer",
+                "itemOffered": {
+                  "@type": "Service",
+                  "name": "Air Sealing & Weatherization"
+                }
+              }
+            ]
+          },
+          "sameAs": [
+            "https://johnandersonservice.com"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://weatherization-nwga.com/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What is the TVA Weatherization Program?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "The TVA Weatherization Program helps income-qualified homeowners in the Tennessee Valley region improve home energy efficiency through insulation, air sealing, and HVAC upgrades at little or no cost."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does insulation cost in Northwest Georgia?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Costs vary based on home size, insulation type, and current condition. Most attic insulation projects in Calhoun and surrounding areas range from $1,200 to $3,500. Anderson HAI offers free estimates and senior/military discounts."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What is the best insulation for homes in NW Georgia?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Spray foam, blown-in cellulose, and fiberglass batts are popular. For attics in our climate zone, blown-in cellulose or fiberglass often provides the best balance of performance and value. Our technicians recommend based on your specific home during a free energy audit."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does air sealing really make a difference?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Air sealing can reduce energy bills by 10-20% by stopping drafts and preventing conditioned air from escaping. It is one of the most cost-effective weatherization improvements."
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Article",
+          "@id": "https://weatherization-nwga.com/#article",
+          "headline": "Complete Weatherization Guide for Northwest Georgia Homes",
+          "author": {
+            "@type": "Organization",
+            "name": "Anderson Heating, Air & Insulation"
+          },
+          "datePublished": "2026-05-11",
+          "dateModified": "2026-05-11",
+          "description": "Everything homeowners in Calhoun, Dalton, Rome, and NW Georgia need to know about weatherization, TVA programs, insulation, and energy efficiency.",
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://weatherization-nwga.com"
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <a href="#top" class="logo">NW Georgia Weatherization Guide</a>
+            <ul class="nav-links">
+                <li><a href="#tva">TVA Programs</a></li>
+                <li><a href="#insulation">Insulation</a></li>
+                <li><a href="#audit">Energy Audits</a></li>
+                <li><a href="#faq">FAQ</a></li>
+            </ul>
+            <a href="tel:7066290749" class="cta-button" style="padding: 0.6rem 1.4rem; font-size: 0.95rem;">(706) 629-0749</a>
+        </nav>
+    </header>
+    
+    <!-- Hero -->
+    <section class="hero" id="top">
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="display: inline-block; background: rgba(194,65,12,0.9); padding: 4px 16px; border-radius: 50px; font-size: 0.9rem; margin-bottom: 1rem;">
+                SERVING CALHOUN &amp; ALL OF NW GEORGIA
+            </div>
+            <h1>Weatherization Guide for Northwest Georgia Homes</h1>
+            <p>Save money, improve comfort, and increase your home's efficiency with expert weatherization from Anderson Heating, Air &amp; Insulation — family-owned since 1978.</p>
+            
+            <div style="margin-top: 2rem;">
+                <a href="https://johnandersonservice.com/contact" class="cta-button">Get Your Free Weatherization Assessment →</a>
+            </div>
+            <p style="margin-top: 1.5rem; font-size: 0.95rem; opacity: 0.85;">Serving Calhoun, Dalton, Rome, Chatsworth, Adairsville, Cartersville &amp; surrounding areas</p>
+        </div>
+    </section>
+    
+    <!-- Trust Bar -->
+    <div class="trust-bar">
+        <strong>45+ years experience • Family owned • Senior &amp; Military Discounts • TVA Approved Contractor</strong>
+    </div>
+    
+    <!-- Stats -->
+    <div class="section" style="padding-top: 2.5rem; padding-bottom: 2.5rem;">
+        <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); text-align: center; gap: 1.5rem;">
+            <div class="stat">
+                <div class="stat-number">45+</div>
+                <div style="margin-top: 0.25rem; font-weight: 600;">Years Serving NW Georgia</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">2,500+</div>
+                <div style="margin-top: 0.25rem; font-weight: 600;">Homes Weatherized</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">15-25%</div>
+                <div style="margin-top: 0.25rem; font-weight: 600;">Average Energy Savings</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">4.9★</div>
+                <div style="margin-top: 0.25rem; font-weight: 600;">Google Rating</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- What is Weatherization -->
+    <div class="section">
+        <div class="section-header">
+            <h2>What is Home Weatherization?</h2>
+            <p style="max-width: 700px; margin: 0 auto; font-size: 1.15rem; color: #555;">
+                Weatherization is the process of making your home more energy efficient by sealing air leaks, adding insulation, and improving HVAC performance. 
+                It dramatically reduces heating and cooling costs while increasing year-round comfort.
+            </p>
+        </div>
+    </div>
+    
+    <!-- TVA Section -->
+    <div id="tva" class="section" style="background: #f8f1e3; border-radius: 20px; padding: 3.5rem 2.5rem; margin: 2rem auto; max-width: 1200px;">
+        <div class="tva-box">
+            <div style="max-width: 800px;">
+                <div style="font-size: 0.95rem; letter-spacing: 1px; opacity: 0.9; margin-bottom: 0.5rem;">OFFICIAL PARTNER</div>
+                <h2 style="color: white; font-size: 2.4rem;">TVA Weatherization Assistance Program</h2>
+                <p style="font-size: 1.15rem; opacity: 0.95; margin: 1rem 0 2rem;">
+                    The Tennessee Valley Authority offers income-qualified homeowners in our region free or low-cost weatherization services including insulation, 
+                    air sealing, and HVAC upgrades.
+                </p>
+                
+                <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; margin-top: 2rem;">
+                    <div style="background: rgba(255,255,255,0.15); padding: 1.25rem; border-radius: 12px; flex: 1; min-width: 240px;">
+                        <strong>✓ Eligibility Check</strong><br>
+                        <span style="opacity: 0.9;">Free assessment to see if you qualify</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.15); padding: 1.25rem; border-radius: 12px; flex: 1; min-width: 240px;">
+                        <strong>✓ Full Weatherization Package</strong><br>
+                        <span style="opacity: 0.9;">Insulation + air sealing + more</span>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.15); padding: 1.25rem; border-radius: 12px; flex: 1; min-width: 240px;">
+                        <strong>✓ No-Cost or Low-Cost</strong><br>
+                        <span style="opacity: 0.9;">Many homeowners pay $0</span>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 2rem;">
+                    <a href="https://johnandersonservice.com/weatherization" class="cta-button">Check TVA Eligibility →</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Insulation Types -->
+    <div id="insulation" class="section">
+        <div class="section-header">
+            <h2>Insulation Options for NW Georgia Homes</h2>
+            <p>Our technicians recommend the right insulation type for your home, climate zone, and budget.</p>
+        </div>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Blown-In Cellulose</h3>
+                <p style="color: #555;">Made from recycled paper. Excellent for attics. High R-value, settles well, and provides superior soundproofing. Our most popular choice for older Calhoun-area homes.</p>
+                <div style="margin-top: 1.25rem; font-size: 0.9rem; font-weight: 600; color: #c2410c;">Best for: Attics • Older Homes</div>
+            </div>
+            
+            <div class="card">
+                <h3>Spray Foam Insulation</h3>
+                <p style="color: #555;">Expands to fill every gap. Highest performance air sealing + insulation in one step. Ideal for new construction, crawl spaces, and rim joists.</p>
+                <div style="margin-top: 1.25rem; font-size: 0.9rem; font-weight: 600; color: #c2410c;">Best for: Crawlspaces • New Builds • Air Sealing</div>
+            </div>
+            
+            <div class="card">
+                <h3>Fiberglass Batt &amp; Blown</h3>
+                <p style="color: #555;">Traditional, cost-effective option. Great for walls and attics when professionally installed. We use high-density products for better performance in Georgia's humid climate.</p>
+                <div style="margin-top: 1.25rem; font-size: 0.9rem; font-weight: 600; color: #c2410c;">Best for: Budget-Conscious Homeowners</div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Energy Audits & Air Sealing -->
+    <div id="audit" class="section">
+        <div class="section-header">
+            <h2>Energy Audits &amp; Air Sealing</h2>
+        </div>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>Comprehensive Home Energy Audit</h3>
+                <p>We use blower door testing, infrared cameras, and duct leakage testing to find exactly where your home is losing energy. You'll receive a detailed report with prioritized recommendations.</p>
+                <ul style="margin-top: 1.5rem; padding-left: 1.2rem; color: #555;">
+                    <li>Attic, wall, and foundation insulation check</li>
+                    <li>Air leakage identification</li>
+                    <li>HVAC system performance review</li>
+                    <li>Written savings estimate</li>
+                </ul>
+            </div>
+            
+            <div class="card">
+                <h3>Professional Air Sealing</h3>
+                <p>Air leaks around windows, doors, electrical outlets, plumbing penetrations, and attic hatches are major sources of energy loss. We seal them all with the right materials for lasting results.</p>
+                <div class="highlight" style="margin-top: 1.75rem; padding: 1.25rem; font-size: 0.95rem;">
+                    <strong>Typical savings:</strong> 10–20% on heating &amp; cooling bills after proper air sealing.
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Why Anderson -->
+    <div class="section" style="background: #1e3a5f; color: white; border-radius: 20px; padding: 3.5rem 2.5rem;">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <h2 style="color: white; font-size: 2.4rem;">Why Homeowners Choose Anderson HAI</h2>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 2rem; margin-top: 3rem; text-align: left;">
+                <div>
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">🛠️</div>
+                    <strong>45+ Years Experience</strong>
+                    <p style="opacity: 0.85; margin-top: 0.5rem;">We've been improving homes in Gordon County and NW Georgia since 1978.</p>
+                </div>
+                <div>
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">👨‍👩‍👧‍👦</div>
+                    <strong>Family Owned &amp; Operated</strong>
+                    <p style="opacity: 0.85; margin-top: 0.5rem;">John Anderson and Shyloh personally oversee every project.</p>
+                </div>
+                <div>
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">⭐</div>
+                    <strong>Full-Service Home Experts</strong>
+                    <p style="opacity: 0.85; margin-top: 0.5rem;">HVAC, insulation, electrical, plumbing, windows — we do it all.</p>
+                </div>
+                <div>
+                    <div style="font-size: 2rem; margin-bottom: 0.5rem;">💰</div>
+                    <strong>Discounts &amp; Financing</strong>
+                    <p style="opacity: 0.85; margin-top: 0.5rem;">Senior, military, and first-responder discounts available. Flexible financing options.</p>
+                </div>
+            </div>
+            
+            <div style="margin-top: 3rem;">
+                <a href="https://johnandersonservice.com" class="cta-button" style="background: white; color: #1e3a5f;">Visit Our Main Website →</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Service Areas -->
+    <div class="section">
+        <div class="section-header">
+            <h2>We Serve All of Northwest Georgia</h2>
+        </div>
+        <div style="text-align: center; max-width: 900px; margin: 0 auto;">
+            <p class="service-area" style="font-size: 1.1rem;">
+                <strong>Primary Service Area:</strong> Calhoun • Gordon County • Dalton • Rome • Chatsworth • Fairmount • Adairsville • Resaca • Jasper • Ellijay • Cartersville • and surrounding communities
+            </p>
+        </div>
+    </div>
+    
+    <!-- FAQ -->
+    <div id="faq" class="section">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        
+        <div class="faq">
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    What is the TVA Weatherization Program?
+                    <span style="font-size: 1.5rem; line-height: 0;">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>The TVA Weatherization Assistance Program provides free or reduced-cost home improvements to income-qualified residents in the Tennessee Valley area. Improvements include attic insulation, wall insulation, air sealing, and sometimes HVAC upgrades. Anderson Heating, Air &amp; Insulation is an approved participating contractor.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    How much does professional insulation cost in Calhoun, GA?
+                    <span style="font-size: 1.5rem; line-height: 0;">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Most attic insulation jobs range from $1,200–$3,500 depending on square footage and material. Wall insulation and full-home packages are higher. We always provide free written estimates. Many TVA-qualified homeowners pay little or nothing.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    How long does a weatherization project take?
+                    <span style="font-size: 1.5rem; line-height: 0;">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>A typical attic insulation + air sealing project takes 1–2 days. Full weatherization including multiple measures can take 3–5 days. We work efficiently to minimize disruption to your home.</p>
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <button class="faq-question" onclick="toggleFAQ(this)">
+                    Will weatherization increase my home's value?
+                    <span style="font-size: 1.5rem; line-height: 0;">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes. Energy-efficient homes sell faster and often for more money. Buyers love lower utility bills and modern comfort. A professionally weatherized home is a strong selling point in the NW Georgia market.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Final CTA -->
+    <div style="background: linear-gradient(#1e3a5f, #2c5282); padding: 4rem 2rem; text-align: center; color: white;">
+        <div style="max-width: 700px; margin: 0 auto;">
+            <h2 style="color: white; font-size: 2.3rem;">Ready to Lower Your Energy Bills?</h2>
+            <p style="font-size: 1.2rem; opacity: 0.95; margin: 1rem 0 2.5rem;">Contact Anderson Heating, Air &amp; Insulation today for a free weatherization assessment.</p>
+            
+            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem;">
+                <a href="tel:7066290749" class="cta-button" style="font-size: 1.25rem; padding: 1.1rem 2.8rem;">Call (706) 629-0749</a>
+                <a href="https://johnandersonservice.com/contact" class="cta-button" style="background: white; color: #1e3a5f; font-size: 1.25rem; padding: 1.1rem 2.8rem;">Request Free Assessment</a>
+            </div>
+            
+            <p style="margin-top: 2rem; opacity: 0.8; font-size: 0.95rem;">
+                "The Paws-itive Choice" for your home since 1978
+            </p>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <p><strong>Anderson Heating, Air &amp; Insulation</strong><br>
+        Formerly John Anderson Service Co. • Calhoun, GA<br>
+        (706) 629-0749 • johnandersonservice.com</p>
+        <p style="margin-top: 1.5rem; opacity: 0.6; font-size: 0.85rem;">
+            This educational resource is provided by Anderson HAI to help Northwest Georgia homeowners.
+        </p>
+    </footer>
+    
+    <script>
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const isOpen = answer.style.display === 'block';
+            
+            // Close all other answers
+            document.querySelectorAll('.faq-answer').forEach(el => {
+                el.style.display = 'none';
+            });
+            
+            // Toggle this one
+            answer.style.display = isOpen ? 'none' : 'block';
+            
+            // Change icon
+            const icon = element.querySelector('span');
+            icon.textContent = isOpen ? '+' : '−';
+        }
+        
+        // Simple keyboard accessibility for FAQ
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && document.activeElement.classList.contains('faq-question')) {
+                document.activeElement.click();
+            }
+        });
+        
+        // Track clicks for SEO (optional analytics placeholder)
+        console.log('%c[SEO] Weatherization microsite loaded — ready for indexing', 'color:#888');
+    </script>
+</body>
+</html>
