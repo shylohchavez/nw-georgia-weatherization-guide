@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://weatherization-nwga.com/sitemap.xml
